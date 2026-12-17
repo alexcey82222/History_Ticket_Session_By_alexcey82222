@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренажёр: Подготовка к зачёту по истории России</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="container top-bar-inner">
+            <img id="mtiLogo" src="assets/logo-mti-light.png" alt="МТИ — Московский технологический институт" class="mti-logo">
+            <button id="themeToggle" class="theme-btn">🌙 Тёмная тема</button>
+            <img src="assets/wave.png" alt="Декор" class="wave-icon">
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <section class="card">
+            <h1 class="main-title">Тренажёр: Подготовка к зачёту по истории России</h1>
+            <p class="subtitle">Группа ОДБИм-103рсоб. Выберите билет или сгенерируйте случайный для проверки знаний.</p>
+
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="ticketSelect">Выбор билета:</label>
+                    <select id="ticketSelect" class="select-input"></select>
+                </div>
+                <div class="control-buttons">
+                    <button id="randomBtn" class="btn btn-yellow">Случайный билет</button>
+                    <button id="resetBtn" class="btn btn-outline">Сбросить прогресс</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <span>Изучено билетов: <strong id="learnedCount">0</strong> из <strong id="totalCount">8</strong></span>
+                <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+            </div>
+        </section>
+
+        <section id="ticketCard" class="card">
+            <div class="ticket-header">
+                <span id="ticketBadge" class="badge">Билет №1</span>
+                <button id="markLearnedBtn" class="btn btn-outline">Отметить как выученный</button>
+            </div>
+            <h2 id="ticketTitle" class="ticket-title">Название билета</h2>
+            <div id="questionsContainer" class="questions-list"></div>
+
+            <div class="nav-footer">
+                <button id="prevBtn" class="btn btn-outline">← Предыдущий</button>
+                <button id="toggleAllAnswersBtn" class="btn btn-dark">Показать / скрыть все ответы</button>
+                <button id="nextBtn" class="btn btn-outline">Следующий →</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Автор: <strong>Бычков Алексей (alexcey82222)</strong> • Группа ОДБИм-103рсоб • МТИ, 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
